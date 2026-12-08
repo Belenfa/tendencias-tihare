@@ -1,111 +1,46 @@
 
-const productos = [
+const modelos = [
 
-    {
-        codigo: "P01",
-        nombre: "True Religion roja",
-        color: "rojo",
-        imagen: "imagenes/polera-01.png"
-    },
-
-    {
-        codigo: "P02",
-        nombre: "True Religion dorada",
-        color: "negro",
-        imagen: "imagenes/polera-02.png"
-    },
-
-    {
-        codigo: "P03",
-        nombre: "True Religion ojo blanca",
-        color: "blanco",
-        imagen: "imagenes/polera-03.png"
-    },
-
-    {
-        codigo: "P04",
-        nombre: "True Religion brillos",
-        color: "negro",
-        imagen: "imagenes/polera-04.png"
-    },
-
-    {
-        codigo: "P05",
-        nombre: "CK rosada",
-        color: "rosado",
-        imagen: "imagenes/polera-05.png"
-    },
-
-    {
-        codigo: "P06",
-        nombre: "EA7 blanca",
-        color: "blanco",
-        imagen: "imagenes/polera-06.png"
-    },
-
-    {
-        codigo: "P07",
-        nombre: "Jordan negra",
-        color: "negro",
-        imagen: "imagenes/polera-07.png"
-    },
-
-    {
-        codigo: "P08",
-        nombre: "Guess azul",
-        color: "azul",
-        imagen: "imagenes/polera-08.png"
-    },
-
-    {
-        codigo: "P09",
-        nombre: "True Religion blanca",
-        color: "blanco",
-        imagen: "imagenes/polera-09.png"
-    },
-
-    {
-        codigo: "P10",
-        nombre: "Modelo Baby Phat",
-        color: "negro",
-        imagen: "imagenes/polera-10.png"
-    },
-
-    {
-        codigo: "P11",
-        nombre: "True Religion ojo rosada",
-        color: "rosado",
-        imagen: "imagenes/polera-11.png"
-    },
-
-    {
-        codigo: "P12",
-        nombre: "CK negra",
-        color: "negro",
-        imagen: "imagenes/polera-12.png"
-    },
-
-    {
-        codigo: "P13",
-        nombre: "Modelo cierre gris",
-        color: "gris",
-        imagen: "imagenes/polera-13.png"
-    },
-
-    {
-        codigo: "P14",
-        nombre: "Modelo cierre rosado",
-        color: "rosado",
-        imagen: "imagenes/polera-14.png"
-    },
-
-    {
-        codigo: "P15",
-        nombre: "Modelo cierre rojo",
-        color: "rojo",
-        imagen: "imagenes/polera-15.png"
-    }
+    ["True Religion blanca con rosado", "blanco"],
+    ["Baby Phat negra con rosado", "negro"],
+    ["Baby Phat negra con dorado", "negro"],
+    ["True Religion negra con rosado", "negro"],
+    ["True Religion ojo negra", "negro"],
+    ["True Religion ojo blanca", "blanco"],
+    ["Tommy Hilfiger roja", "rojo"],
+    ["True Religion cerezas blanca", "blanco"],
+    ["True Religion cerezas negra", "negro"],
+    ["CK roja", "rojo"],
+    ["True Religion floral blanca", "blanco"],
+    ["CK blanca", "blanco"],
+    ["EA7 roja con blanco", "rojo"],
+    ["EA7 blanca con negro", "blanco"],
+    ["Tommy Hilfiger blanca", "blanco"],
+    ["Jordan blanca con rojo", "blanco"],
+    ["True Religion World Tour negra", "negro"],
+    ["Jordan negra con blanco", "negro"],
+    ["Jordan negra con rojo", "negro"],
+    ["True Religion floral roja", "rojo"],
+    ["EA7 roja con negro", "rojo"],
+    ["Jordan blanca con negro", "blanco"],
+    ["EA7 blanca con rosado", "blanco"],
+    ["EA7 negra", "negro"],
+    ["Tommy Hilfiger negra", "negro"]
 
 ];
 
+const productos = modelos.map((modelo, indice) => {
+
+    const numero = String(indice + 1).padStart(2, "0");
+
+    return {
+        codigo: "P" + numero,
+        nombre: modelo[0],
+        color: modelo[1],
+        imagen: "imagenes/polera-" + numero + ".png"
+    };
+
+});
+
 const tallaGeneral = "Estándar pequeña";
+
