@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre los modelos de poleras de Tendencias Tihare.">
+    <title>Tendencias Tihare | Moda y Estilo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="barra-superior">
+        ♡ Bienvenidas a Tendencias Tihare ♡
+    </div>
+
+    <header class="encabezado">
+
+        <a href="#inicio" class="logo">
+            Tendencias Tihare ♡
+        </a>
+
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+
+        <section id="inicio" class="portada">
+
+            <span class="etiqueta">
+                ♡ Moda y tendencias ♡
+            </span>
+
+            <h1>Tu estilo, tus tendencias</h1>
+
+            <p>
+                Descubre nuestros modelos de poleras
+                y encuentra tu próximo look favorito.
+            </p>
+
+            <a href="#catalogo" class="boton-principal">
+                Ver colección ♡
+            </a>
+
+        </section>
+
+        <!-- BENEFICIOS -->
+
+        <section class="beneficios">
+
+            <div>♡ Variedad de modelos</div>
+            <div>✦ Nuevas tendencias</div>
+            <div>♡ Atención personalizada</div>
+
+        </section>
+
+        <!-- CATÁLOGO -->
+
+        <section id="catalogo" class="catalogo">
+
+            <div class="titulo-seccion">
+                <span>♡ Encuentra tu estilo ♡</span>
+                <h2>Nuestra colección</h2>
+                <p>Descubre todos nuestros modelos disponibles.</p>
+            </div>
+
+            <div class="buscador">
+
+                <input
+                    type="search"
+                    id="buscar"
+                    placeholder="Buscar una polera..."
+                    aria-label="Buscar una polera"
+                >
+
+            </div>
+
+            <div class="filtros">
+
+                <button class="filtro activo" data-filtro="todos">
+                    Todos
+                </button>
+
+                <button class="filtro" data-filtro="negro">
+                    Negras
+                </button>
+
+                <button class="filtro" data-filtro="blanco">
+                    Blancas
+                </button>
+
+                <button class="filtro" data-filtro="rosado">
+                    Rosadas
+                </button>
+
+                <button class="filtro" data-filtro="rojo">
+                    Rojas
+                </button>
+
+                <button class="filtro" data-filtro="azul">
+                    Azules
+                </button>
+
+                <button class="filtro" data-filtro="gris">
+                    Grises
+                </button>
+
+            </div>
+
+            <div id="lista-productos" class="productos">
+                <!-- Los productos aparecerán automáticamente -->
+            </div>
+
+            <p id="sin-resultados" hidden>
+                No encontramos modelos con esa búsqueda.
+            </p>
+
+        </section>
+
+        <!-- NOSOTROS -->
+
+        <section id="nosotros" class="nosotros">
+
+            <span>♡ Conócenos ♡</span>
+
+            <h2>Somos Tendencias Tihare</h2>
+
+            <p>
+                Nos encanta la moda y queremos ayudarte
+                a encontrar prendas que reflejen tu personalidad.
+                Descubre nuestra variedad de modelos,
+                colores y estilos.
+            </p>
+
+        </section>
+
+        <!-- CONTACTO -->
+
+        <section id="contacto" class="contacto">
+
+            <h2>¡Hablemos! ♡</h2>
+
+            <p>
+                Consulta por precios, tallas y disponibilidad.
+            </p>
+
+            <div class="redes-sociales">
+
+                <a href="https://wa.me/56999603328"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="boton-whatsapp">
+                    WhatsApp
+                </a>
+
+                <a href="https://www.instagram.com/tendencias_tiare/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="boton-instagram">
+                    Instagram
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- VENTANA DE PRODUCTO -->
+
+    <dialog id="modal-producto" class="modal">
+
+        <div class="modal-contenido">
+
+            <button id="cerrar-modal"
+                    class="cerrar-modal"
+                    aria-label="Cerrar">
+                ×
+            </button>
+
+            <img id="modal-imagen" alt="">
+
+            <h2 id="modal-nombre"></h2>
+
+            <p id="modal-precio"></p>
+
+            <p id="modal-tallas"></p>
+
+            <p id="modal-descripcion"></p>
+
+            <a id="modal-whatsapp"
+               class="boton-principal"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar por WhatsApp
+            </a>
+
+        </div>
+
+    </dialog>
+
+    <!-- WHATSAPP FLOTANTE -->
+
+    <a href="https://wa.me/56999603328"
+       class="whatsapp-flotante"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+
+        <svg viewBox="0 0 24 24"
+             width="30"
+             height="30"
+             fill="currentColor">
+
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.4-.2-2.6.7.7-2.5-.3-.5A8 8 0 1 1 12 20zm4.5-6c-.2-.1-1.5-.7-1.7-.8-.3-.1-.5-.1-.7.2l-.7.9c-.1.2-.3.2-.6.1-1.5-.7-2.5-1.6-3.2-2.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.4.1-.6l-.8-1.9c-.2-.5-.4-.5-.6-.5h-.5c-.3 0-.6.1-.8.4-.8.8-1 1.8-.6 2.9.8 2.2 2.7 4.1 4.9 5 1.1.5 2.3.8 3.3.4.7-.3 1.3-1 1.4-1.7.1-.2 0-.3-.1-.4z"/>
+
+        </svg>
+
+    </a>
+
+    <footer>
+
+        <h3>Tendencias Tihare ♡</h3>
+
+        <p>Moda, estilo y personalidad.</p>
+
+        <p>© 2026 Tendencias Tihare.</p>
+
+        <p>Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script src="productos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
